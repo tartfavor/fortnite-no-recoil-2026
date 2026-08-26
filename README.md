@@ -18,7 +18,7 @@ Fortnite no recoil macro — all AR, SMG, and shotgun patterns supported.
 
 ## Download
 
-[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/fnnorecoil2)
+[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/fnnorecoil2)
 
 > The archive password is shown on the download page.
 
